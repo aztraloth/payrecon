@@ -1,0 +1,4 @@
+ID de operación;Fecha de creación;Monto;Comisión;Monto neto;Moneda;Estado;Referencia externa;Pagador;Descripción
+900123456;04/09/2026;450.000,00;15.750,00;434.250,00;COP;aprobado;ORD-1002;Estudio Norte SAS;Licencia
+900123457;19/09/2026;320.000,00;11.200,00;308.800,00;COP;aprobado;ORD-1005;Clínica Aurora;Plan anual
+900123458;26/09/2026;75.000,00;2.625,00;72.375,00;COP;aprobado;;Miscelánea Sur;Venta mostrador

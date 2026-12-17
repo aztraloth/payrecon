@@ -1,0 +1,7 @@
+id,created,amount,fee,net,currency,status,reference,customer,description
+ch_3Px901,2026-09-02,121.00,3.81,117.19,EUR,succeeded,ORD-1001,ACME Utilities SL,Plan mensual
+ch_3Px902,2026-09-11,89.90,2.91,86.99,EUR,succeeded,,Libreria Faro,Suscripcion anual
+ch_3Px903,2026-09-16,240.00,7.26,232.74,EUR,succeeded,ORD-1004,Talleres Roble,Servicio de septiembre
+ch_3Px903,2026-09-16,240.00,7.26,232.74,EUR,succeeded,ORD-1004,Talleres Roble,Servicio de septiembre
+ch_3Px904,2026-09-21,55.00,1.87,53.13,EUR,succeeded,,Particular,Donacion
+ch_3Px905,2026-09-24,-89.90,0.00,-89.90,EUR,refunded,,Libreria Faro,Reembolso
