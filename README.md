@@ -128,7 +128,9 @@ appear with their own status so they are not counted as money in.
 .\.venv\Scripts\python.exe -m ruff check src tests
 ```
 
-The sample exports are invented: names, ids and amounts are made up.
+The sample exports are invented: names, ids and amounts are made up. There are
+48 tests; the full list, with what each test proves, is in
+[TESTS.md](TESTS.md).
 
 ## License
 
